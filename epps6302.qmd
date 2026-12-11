@@ -14,3 +14,5 @@ title: "EPPS 6302"
 - [Assignment 7](assign07.html)
 - [Assignment 8: Record Linkage](assign_linkage.html)
 - [November 17 Colloquium: Silicon Sampling Methods in Public Opinion Research](nov17_colloquium.html)
+- [Final Project: Same Event, Different Narratives](Lee_FinalProject.pdf)  
+  *Jing Tao, Insang Lee, Wenyi Wang, and Hanying Bi*
